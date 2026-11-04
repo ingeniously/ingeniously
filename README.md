@@ -25,7 +25,7 @@
 
 📍I am Cedric Francois ,and I work on Autonomous Intelligent Systems with a focus on Unmanned Systems Transportation. My work involves trajectory planning, motion detection, decision-making for autonomous vehicles, and  multi-modal systems in autonomous driving. I am also exploring Multi-Camera Object Re-Identification, Self-Supervised Multi-Object Tracking, and Safety-Aware  trajectory prediction
 
-- ⚡ I'm currently Studying a Msc. in Computer Science and Artificial Intelligence with a focus Autonomous Intelligent Systems Engineering at Donguuk university in South Korea (Seoul)
+- ⚡ I'm currently working as an Autonomous Intelligent Systems Engineer specialised in vision-Language action and world models in South Korea (Seoul)
 - 🔭 I’m working on areas related to Unmanned Intelligence Systems (UIS), Intelligent Transportation Systems (ITS), and Large Multimodal Model(LMM).
 - 🌱 My expertise lies in AI, robotics, and machine learning for autonomous driving
 
